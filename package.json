@@ -5,7 +5,9 @@
   "description": "Embedded Storybook viewer",
   "scripts": {
     "start": "serve",
-    "build": "echo 'No build step needed'"
+    "build": "npm run build-storybook",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o storybook-deploy"
   },
   "dependencies": {
     "serve": "^14.2.0"
